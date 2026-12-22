@@ -1,10 +1,24 @@
-# Differentials on the Smooth Real Line: The Exponential Obstruction and the Role of Choice
+# Differentials on the Smooth Real Line
 
 Sławomir Kapka
 
+## Version 2 · 22 December 2026
+
+**[Distribution-valued derivations and the role of choice (PDF)](algebra-analysis-logic-v2.pdf)**
+
+The exponential defect is nonzero in ZF. Whether a derivation into the distributions supported at zero detects it is independent of ZF + DC, relative to the consistency of ZFC. Under Baire regularity the comparison kernel has trivial real algebraic dual.
+
+In ZFC, for targets of real dimension below the continuum, a nonordinary derivation exists exactly when the target contains the distributions supported at some point as a submodule. The finite-pole localization shows why the zero-fiber criterion has a dimension restriction.
+
+- [Independence and the real dual, pp. 7–8](algebra-analysis-logic-v2.pdf#page=7)
+- [Classification and minimum dimension, pp. 9–10](algebra-analysis-logic-v2.pdf#page=9)
+- [The continuum case and open questions, pp. 10–13](algebra-analysis-logic-v2.pdf#page=10)
+
+## Version 1 · The Exponential Obstruction and the Role of Choice
+
 [Read the manuscript (PDF)](algebra-analysis-logic.pdf)
 
-## Abstract
+### Abstract
 
 Ordinary differentiation on the real line satisfies the smooth chain rule.
 Kähler differentials impose only linearity and the product rule. We give a
