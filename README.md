@@ -15,7 +15,8 @@ The revised manuscript constructs a cyclic detector in ZF. In ZFC it proves that
 - [The real dual, independence and a derivation onto the point distributions, pp. 10–12](algebra-analysis-logic-v3.pdf#page=10)
 - [Classification, minimum dimension and a cyclic detector in ZF, pp. 13–16](algebra-analysis-logic-v3.pdf#page=13)
 - [Finite poles, the comparison table and Noetherian submodules, pp. 17–21](algebra-analysis-logic-v3.pdf#page=17)
-- [Open questions, the reduced orbit and failure of lifting, pp. 22–24](algebra-analysis-logic-v3.pdf#page=22)
+- [Endomorphisms after Noetherian reduction and failure of lifting, pp. 22–23](algebra-analysis-logic-v3.pdf#page=22)
+- [Discussion and open questions, p. 24](algebra-analysis-logic-v3.pdf#page=24)
 
 ## Version 2 · 22 December 2026
 
