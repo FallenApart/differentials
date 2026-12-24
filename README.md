@@ -2,6 +2,18 @@
 
 Sławomir Kapka
 
+## Version 3 · 24 December 2026
+
+**[Universality, obstructions and the role of choice (PDF)](algebra-analysis-logic-v3.pdf)**
+
+If a real-linear derivation obeys the product rule and we know its value on the coordinate function, must we know its value on the exponential? The answer depends on the target module. Version 3 develops this question through first jets and distributions at a point, then proves the classification below the continuum and examines what happens at the bound.
+
+- [Ordinary and Kähler differentials, geometricity and the main results, pp. 1–4](algebra-analysis-logic-v3.pdf#page=1)
+- [The choice-free obstruction and the tests for universality, pp. 5–10](algebra-analysis-logic-v3.pdf#page=5)
+- [The real dual, independence and a derivation onto the point distributions, pp. 10–12](algebra-analysis-logic-v3.pdf#page=10)
+- [Classification, minimum dimension and the cyclic example, pp. 13–14](algebra-analysis-logic-v3.pdf#page=13)
+- [Finite poles, the comparison table and open questions, pp. 15–17](algebra-analysis-logic-v3.pdf#page=15)
+
 ## Version 2 · 22 December 2026
 
 **[Distribution-valued derivations and the role of choice (PDF)](algebra-analysis-logic-v2.pdf)**
