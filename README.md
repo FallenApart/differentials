@@ -11,7 +11,7 @@ If a real-linear derivation obeys the product rule and we know its value on the 
 The revised manuscript constructs a cyclic detector in ZF. In ZFC it proves that every nonzero Noetherian module over the finite-pole ring detects the exponential defect. After every Noetherian reduction of the coefficient ring, endomorphisms of the reduced kernel can send the defect to any element, compatibly across reductions. Some compatible families fail to lift. The global endomorphism question and the implication for arbitrary targets remain open here.
 
 - [Ordinary and Kähler differentials, geometricity and the main results, pp. 1–4](algebra-analysis-logic-v3.pdf#page=1)
-- [The choice-free obstruction and the tests for universality, pp. 5–10](algebra-analysis-logic-v3.pdf#page=5)
+- [The exponential defect in ZF and the tests for universality, pp. 5–10](algebra-analysis-logic-v3.pdf#page=5)
 - [The real dual, independence and a derivation onto the point distributions, pp. 10–12](algebra-analysis-logic-v3.pdf#page=10)
 - [Classification, minimum dimension and a cyclic detector in ZF, pp. 13–16](algebra-analysis-logic-v3.pdf#page=13)
 - [Finite poles, the comparison table and Noetherian submodules, pp. 17–21](algebra-analysis-logic-v3.pdf#page=17)
