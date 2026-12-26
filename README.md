@@ -2,21 +2,23 @@
 
 Sławomir Kapka
 
-## Version 3 · 24 December 2026
+## Version 3 · 26 December 2026
 
-**[Universality, obstructions and the role of choice (PDF)](algebra-analysis-logic-v3.pdf)**
+**[Universality, defects and the role of choice (PDF)](algebra-analysis-logic-v3.pdf)**
 
-If a real-linear derivation obeys the product rule and we know its value on the coordinate function, must we know its value on the exponential? The answer depends on the target module. Version 3 develops this question through first jets and distributions at a point, then proves the classification below the continuum and examines what happens at the bound.
+When does the product rule force the chain rule? The paper asks which target modules make ordinary one-forms universal, how small a module can detect a defect, whether testing the exponential suffices and how the answers depend on choice. Figure 1 separates the known cases from the remaining open question.
 
 The revised manuscript constructs a cyclic detector in ZF. In ZFC it proves that every nonzero Noetherian module over the finite-pole ring detects the exponential defect. After every Noetherian reduction of the coefficient ring, endomorphisms of the reduced kernel can send the defect to any element, compatibly across reductions. Some compatible families fail to lift. The global endomorphism question and the implication for arbitrary targets remain open here.
 
-- [Ordinary and Kähler differentials, geometricity and the main results, pp. 1–4](algebra-analysis-logic-v3.pdf#page=1)
-- [The exponential defect in ZF and the tests for universality, pp. 5–10](algebra-analysis-logic-v3.pdf#page=5)
-- [The real dual, independence and a derivation onto the point distributions, pp. 10–12](algebra-analysis-logic-v3.pdf#page=10)
-- [Classification, minimum dimension and a cyclic detector in ZF, pp. 13–16](algebra-analysis-logic-v3.pdf#page=13)
-- [Finite poles, the comparison table and Noetherian submodules, pp. 17–21](algebra-analysis-logic-v3.pdf#page=17)
-- [Endomorphisms after Noetherian reduction and failure of lifting, pp. 22–23](algebra-analysis-logic-v3.pdf#page=22)
-- [Discussion and open questions, p. 24](algebra-analysis-logic-v3.pdf#page=24)
+- [Research questions and Figure 1, p. 1](algebra-analysis-logic-v3.pdf#page=1)
+- [Ordinary and Kähler differentials, geometricity and the main results, pp. 2–5](algebra-analysis-logic-v3.pdf#page=2)
+- [The exponential defect in ZF and the tests for universality, pp. 6–11](algebra-analysis-logic-v3.pdf#page=6)
+- [The real dual, independence and a derivation onto the point distributions, pp. 11–13](algebra-analysis-logic-v3.pdf#page=11)
+- [Classification, minimum dimension and a cyclic detector in ZF, pp. 14–17](algebra-analysis-logic-v3.pdf#page=14)
+- [Finite poles, the comparison table and Noetherian submodules, pp. 18–22](algebra-analysis-logic-v3.pdf#page=18)
+- [Endomorphisms after Noetherian reduction and failure of lifting, pp. 23–24](algebra-analysis-logic-v3.pdf#page=23)
+- [Discussion and open questions, p. 25](algebra-analysis-logic-v3.pdf#page=25)
+- [References, p. 26](algebra-analysis-logic-v3.pdf#page=26)
 
 ## Version 2 · 22 December 2026
 
