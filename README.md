@@ -6,7 +6,7 @@ Sławomir Kapka
 
 **[Universality, defects and the role of choice (PDF)](algebra-analysis-logic-v3.pdf)**
 
-When does the product rule force the chain rule? The paper asks which target modules make ordinary one-forms universal, how small a module can detect a defect, whether testing the exponential suffices and how the answers depend on choice. Figure 1 separates the known cases from the remaining open question.
+If two derivations agree on the coordinate $x$, must they agree on every smooth function? For polynomials, agreement follows from the product rule. For smooth functions, the answer depends on the target module. This leads to four natural questions about universality, the size of a detecting module, the exponential test and the role of choice. Figure 1 separates the known cases from the remaining open question.
 
 Below the continuum, Theorem 20 shows in ZFC that a target admits a nonordinary derivation exactly when it contains a copy of the distributions supported at one point. Such a target always detects the exponential defect. Theorem 23 constructs a cyclic detector in ZF.
 
