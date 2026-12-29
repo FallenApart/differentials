@@ -4,7 +4,7 @@ Sławomir Kapka
 
 ## Version 3 · 26 December 2026
 
-**[Universality, defects and the role of choice (PDF)](algebra-analysis-logic-v3.pdf)**
+**[Universality, defects, detectors and the role of choice (PDF)](algebra-analysis-logic-v3.pdf)**
 
 If two derivations agree on the coordinate $x$, must they agree on every smooth function? For polynomials, agreement follows from the product rule. For smooth functions, the answer depends on the target module. This leads to four natural questions about universality, the size of a detecting module, the exponential test and the role of choice. Figure 1 separates the known cases from the remaining open question.
 
