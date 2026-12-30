@@ -6,11 +6,11 @@ Sławomir Kapka
 
 **[Universality, defects, detectors and the role of choice (PDF)](algebra-analysis-logic-v5.pdf)**
 
-If two derivations into the same module agree on $x$ but disagree on a smooth function, can we find a pair that disagrees on $e^x$? Theorem 20 gives a positive answer in ZFC below the continuum in real dimension. The general question remains open in this paper.
+If two derivations into the same module agree on $x$ but disagree on a smooth function, can we find a pair that disagrees on $e^x$? Theorem 5.3 gives a positive answer in ZFC below the continuum in real dimension. The general question remains open in this paper.
 
-**Two minima.** In ZFC the smallest possible real dimension of a detector is $\aleph_0$. A single generator over $C^\infty(\mathbb R)$ also suffices, even in ZF. Proposition 22 shows why the two minima cannot occur together in ZFC. Every finitely generated detector has real dimension $|\mathbb R|$.
+**Two minima.** In ZFC the smallest possible real dimension of a detector is $\aleph_0$. A single generator over $C^\infty(\mathbb R)$ also suffices, even in ZF. Proposition 5.5 shows why the two minima cannot occur together in ZFC. Every finitely generated detector has real dimension $|\mathbb R|$.
 
-**The continuum case.** Proposition 31 collects the restrictions on a possible counterexample. Section 7 explains how the images of the exponential defect under endomorphisms constrain such a target and why compatible solutions after Noetherian reduction may fail to lift.
+**The continuum case.** Proposition 6.6 collects the restrictions on a possible counterexample. Section 7 explains how the images of the exponential defect under endomorphisms constrain such a target and why compatible solutions after Noetherian reduction may fail to lift.
 
 - [Research questions and Figure 1, p. 1](algebra-analysis-logic-v5.pdf#page=1)
 - [The exponential defect and tests for universality, pp. 6–11](algebra-analysis-logic-v5.pdf#page=6)
