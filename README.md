@@ -2,6 +2,30 @@
 
 Sławomir Kapka
 
+## Version 9 · 31 December 2026
+
+**[Universality, defects, detectors and the role of choice (PDF)](algebra-analysis-logic-v9.pdf)**
+
+If two derivations into one module agree on $x$ but differ on some smooth function, can we find a pair that differs on $e^x$? Theorem 5.3 gives an affirmative answer in ZFC below the continuum in real dimension. The general question remains open in this paper.
+
+Version 9 proves automatic continuity using binary expansions and constructs the Taylor map onto a power series ring using only finite Taylor polynomials at each point. A canonical decomposition of Noetherian quotients now gives a common proof of the local structure needed for detection and compatible retractions.
+
+- [Research questions and Figure 1, p. 1](algebra-analysis-logic-v9.pdf#page=1)
+- [Prior work and contributions, p. 5](algebra-analysis-logic-v9.pdf#page=5)
+- [The exponential defect and universality, pp. 6–11](algebra-analysis-logic-v9.pdf#page=6)
+- [Automatic continuity by binary expansion (Lemma 4.2), pp. 11–12](algebra-analysis-logic-v9.pdf#page=11)
+- [Independence for point-supported distributions (Theorem 4.4), p. 13](algebra-analysis-logic-v9.pdf#page=13)
+- [The exponential test below the continuum (Theorem 5.3), p. 14](algebra-analysis-logic-v9.pdf#page=14)
+- [Minimum dimension and number of generators, pp. 15–16](algebra-analysis-logic-v9.pdf#page=15)
+- [A cyclic detector in ZF, pp. 17–18](algebra-analysis-logic-v9.pdf#page=17)
+- [Localization and Taylor fields, pp. 19–20](algebra-analysis-logic-v9.pdf#page=19)
+- [Separated quotients and finite Taylor interpolation (Theorem 6.5), pp. 21–22](algebra-analysis-logic-v9.pdf#page=21)
+- [Noetherian quotients and detection (Lemma 6.8 and Corollary 6.9), p. 24](algebra-analysis-logic-v9.pdf#page=24)
+- [Restrictions on a counterexample and the reduced orbit, p. 25](algebra-analysis-logic-v9.pdf#page=25)
+- [Compatible retractions and lifting, p. 26](algebra-analysis-logic-v9.pdf#page=26)
+- [Open questions, p. 27](algebra-analysis-logic-v9.pdf#page=27)
+- [References, p. 28](algebra-analysis-logic-v9.pdf#page=28)
+
 ## Version 8 · 31 December 2026
 
 **[Universality, defects, detectors and the role of choice (PDF)](algebra-analysis-logic-v8.pdf)**
