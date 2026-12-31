@@ -2,6 +2,26 @@
 
 Sławomir Kapka
 
+## Version 8 · 31 December 2026
+
+**[Universality, defects, detectors and the role of choice (PDF)](algebra-analysis-logic-v8.pdf)**
+
+If two derivations into one module agree on $x$ but differ on some smooth function, can we find a pair that differs on $e^x$? Theorem 5.3 answers this in ZFC below the continuum in real dimension. The general question remains open in this paper.
+
+Version 8 simplifies the construction of a cyclic detector in ZF. Lemma 5.7 uses row reduction and a field quotient of a countable ring. Theorem 5.8 uses distinct fractional powers multiplied by a common flat factor to separate coefficients at the points $1/n$.
+
+- [Research questions and Figure 1, p. 1](algebra-analysis-logic-v8.pdf#page=1)
+- [Prior work and contributions, p. 5](algebra-analysis-logic-v8.pdf#page=5)
+- [Choice and point-supported distributions, pp. 11–13](algebra-analysis-logic-v8.pdf#page=11)
+- [The exponential test below the continuum, p. 14](algebra-analysis-logic-v8.pdf#page=14)
+- [Minimum dimension and number of generators, pp. 15–16](algebra-analysis-logic-v8.pdf#page=15)
+- [Finite numerical constraints in ZF (Lemma 5.7), p. 17](algebra-analysis-logic-v8.pdf#page=17)
+- [A cyclic detector in ZF (Theorem 5.8), p. 18](algebra-analysis-logic-v8.pdf#page=18)
+- [The continuum case and separated quotients, pp. 19–24](algebra-analysis-logic-v8.pdf#page=19)
+- [Splitting and lifting, pp. 25–26](algebra-analysis-logic-v8.pdf#page=25)
+- [Open questions, p. 27](algebra-analysis-logic-v8.pdf#page=27)
+- [References, p. 28](algebra-analysis-logic-v8.pdf#page=28)
+
 ## Version 7 · 31 December 2026
 
 **[Universality, defects, detectors and the role of choice (PDF)](algebra-analysis-logic-v7.pdf)**
