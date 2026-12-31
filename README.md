@@ -13,6 +13,8 @@ If two derivations into the same module agree on $x$ but disagree on a smooth fu
 **The continuum case.** Proposition 6.6 collects the restrictions on a possible counterexample. Section 7 explains how the images of the exponential defect under endomorphisms constrain such a target and why compatible solutions after Noetherian reduction may fail to lift.
 
 - [Research questions and Figure 1, p. 1](algebra-analysis-logic-v5.pdf#page=1)
+- [Guide to the main results, p. 2](algebra-analysis-logic-v5.pdf#page=2)
+- [Main theorem on the exponential test below the continuum (Theorem 5.3), p. 14](algebra-analysis-logic-v5.pdf#page=14)
 - [The exponential defect and tests for universality, pp. 6–11](algebra-analysis-logic-v5.pdf#page=6)
 - [The role of choice and point-supported distributions, pp. 11–13](algebra-analysis-logic-v5.pdf#page=11)
 - [Classification, the dimension gap and Table 2, pp. 14–16](algebra-analysis-logic-v5.pdf#page=14)
