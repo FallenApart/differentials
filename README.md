@@ -2,6 +2,28 @@
 
 Sławomir Kapka
 
+## Version 10 · 1 January 2027
+
+**[Universality, defects, detectors and the role of choice (PDF)](algebra-analysis-logic-v10.pdf)**
+
+If two derivations into a fixed module agree on $x$ but differ on some smooth function, can we find a pair that differs on $e^x$? In ZFC the answer is yes whenever every vector is killed by some nonzero polynomial in $x$. This includes all targets of real dimension below the continuum and examples of arbitrarily large dimension. The question remains open for arbitrary targets.
+
+Version 10 relates the results to Osborn’s work on derivations of smooth functions. It gives a common proof of the dimension bounds, separates the continuum example from the study of Noetherian quotients, and combines the splitting and compatibility arguments.
+
+- [Four research questions and Figure 1, p. 1](algebra-analysis-logic-v10.pdf#page=1)
+- [Prior work and contributions, p. 5](algebra-analysis-logic-v10.pdf#page=5)
+- [Relative differentials and the exponential defect, pp. 6–9](algebra-analysis-logic-v10.pdf#page=6)
+- [Unique division on the comparison kernel, pp. 9–10](algebra-analysis-logic-v10.pdf#page=9)
+- [Point-supported distributions and independence, pp. 11–13](algebra-analysis-logic-v10.pdf#page=11)
+- [Polynomial torsion and the exponential test, p. 14](algebra-analysis-logic-v10.pdf#page=14)
+- [Minimum dimension and number of generators, pp. 15–16](algebra-analysis-logic-v10.pdf#page=15)
+- [A cyclic detector in ZF, pp. 17–18](algebra-analysis-logic-v10.pdf#page=17)
+- [The continuum boundary and the table of converses, pp. 19–20](algebra-analysis-logic-v10.pdf#page=19)
+- [Detection over Noetherian quotients, pp. 21–24](algebra-analysis-logic-v10.pdf#page=21)
+- [Splitting and lifting, p. 25](algebra-analysis-logic-v10.pdf#page=25)
+- [Open questions, p. 26](algebra-analysis-logic-v10.pdf#page=26)
+- [References, p. 27](algebra-analysis-logic-v10.pdf#page=27)
+
 ## Version 9 · 31 December 2026
 
 **[Universality, defects, detectors and the role of choice (PDF)](algebra-analysis-logic-v9.pdf)**
