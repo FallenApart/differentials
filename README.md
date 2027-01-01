@@ -2,6 +2,28 @@
 
 Sławomir Kapka
 
+## Version 13 · 1 January 2027
+
+**[Universality, defects, detectors and the role of choice (PDF)](algebra-analysis-logic-v13.pdf)**
+
+Suppose each vector of a $C^\infty(\mathbb R)$-module $N$ is killed by some nonzero polynomial in $x$. In ZFC, a real-linear derivation into $N$ can violate $D(f)=f'D(x)$ exactly when $N$ contains a copy of the distributions supported at a single point. In that case one can choose a derivation with $D(x)=0$ and $D(e^x)\ne 0$. The classification applies to every target of real dimension below the continuum.
+
+Version 13 clarifies why the dimension bound is sharp for the divisibility criterion. Whether every module admitting a nonordinary derivation also admits one violating the exponential identity remains open. The revised proofs explain how the finite systems in Theorem 5.8 fit together and state the factorization used in Lemma A.1. Section 8 now treats each open question separately.
+
+- [Four research questions and Figure 1, p. 1](algebra-analysis-logic-v13.pdf#page=1)
+- [Prior work and contributions, p. 5](algebra-analysis-logic-v13.pdf#page=5)
+- [Relative differentials and the exponential defect, pp. 6–9](algebra-analysis-logic-v13.pdf#page=6)
+- [Unique division on the comparison kernel, pp. 9–10](algebra-analysis-logic-v13.pdf#page=9)
+- [Point-supported distributions and independence, pp. 11–13](algebra-analysis-logic-v13.pdf#page=11)
+- [Polynomial torsion and the exponential test, p. 14](algebra-analysis-logic-v13.pdf#page=14)
+- [Minimum dimension and number of generators, pp. 15–16](algebra-analysis-logic-v13.pdf#page=15)
+- [A cyclic detector in ZF, pp. 17–18](algebra-analysis-logic-v13.pdf#page=17)
+- [The continuum boundary and the table of converses, pp. 19–20](algebra-analysis-logic-v13.pdf#page=19)
+- [Detection, splitting and lifting, pp. 21–22](algebra-analysis-logic-v13.pdf#page=21)
+- [Five open questions, p. 23](algebra-analysis-logic-v13.pdf#page=23)
+- [Appendix A. Structure of the Noetherian quotients, pp. 24–25](algebra-analysis-logic-v13.pdf#page=24)
+- [References, p. 26](algebra-analysis-logic-v13.pdf#page=26)
+
 ## Version 12 · 1 January 2027
 
 **[Universality, defects, detectors and the role of choice (PDF)](algebra-analysis-logic-v12.pdf)**
