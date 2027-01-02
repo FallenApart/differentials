@@ -2,6 +2,26 @@
 
 Sławomir Kapka
 
+## Version 14 · 2 January 2027
+
+**[Universality, defects, detectors and the role of choice (PDF)](algebra-analysis-logic-v14.pdf)**
+
+Fix a smooth function $f$ and a module $N$ over $C^\infty(\mathbb R)$. What values can $D(f)$ take as $D$ ranges over real-linear derivations into $N$ with $D(x)=0$?
+
+When every vector in $N$ is killed by some nonzero polynomial in $x$, Theorem 5.4 gives the full set of values in ZFC. In particular, $f$ can replace $e^x$ as a test for all such targets exactly when its Taylor series at every point is transcendental over $\mathbb R(t)$. Whether the exponential test works for arbitrary targets remains open.
+
+Version 14 also classifies all derivations into distributions supported at one point on the line. It extends the minimum dimension and independence results to $\mathbb R^d$ for every $d\geq 1$. In ZF, a single derivation into a cyclic module detects precisely the functions whose Taylor series at zero is transcendental over $\mathbb R(t)$.
+
+- [Four research questions and Figure 1, p. 1](algebra-analysis-logic-v14.pdf#page=1)
+- [Prior work and contributions, p. 5](algebra-analysis-logic-v14.pdf#page=5)
+- [Classification at one point and extension to several variables, pp. 14–15](algebra-analysis-logic-v14.pdf#page=14)
+- [Polynomial torsion and the sharp Taylor criterion, pp. 16–17](algebra-analysis-logic-v14.pdf#page=16)
+- [Simultaneous detection in a cyclic module without choice, p. 20](algebra-analysis-logic-v14.pdf#page=20)
+- [The continuum boundary, pp. 21–22](algebra-analysis-logic-v14.pdf#page=21)
+- [Noetherian quotients, extension of maps and purity, pp. 23–25](algebra-analysis-logic-v14.pdf#page=23)
+- [Open questions, p. 26](algebra-analysis-logic-v14.pdf#page=26)
+- [Appendix A and references, pp. 27–30](algebra-analysis-logic-v14.pdf#page=27)
+
 ## Version 13 · 1 January 2027
 
 **[Universality, defects, detectors and the role of choice (PDF)](algebra-analysis-logic-v13.pdf)**
