@@ -2,6 +2,26 @@
 
 Sławomir Kapka
 
+## Version 18 · 2 January 2027
+
+**[Universality, defects, detectors and the role of choice (PDF)](algebra-analysis-logic-v18.pdf)**
+
+If two derivations agree on $x$ and on a fixed tuple of functions, when must they agree on $f$? Theorem 3.9 gives a common answer for the empty tuple, the exponential and more general tuples whose rational function field embeds in the localization at nonzero polynomials in $x$.
+
+Theorem 7.2 characterizes simultaneous prescriptions on every nonzero Noetherian quotient of this localization. For each nonconstant square-free polynomial $P$, the function $P(x,f_1,\ldots,f_r)$ must have only finitely many multiple real zeros and no flat zero. These conditions suffice. For real-analytic functions definable in one o-minimal expansion, the criterion reduces to algebraic independence over $\mathbb R(x)$.
+
+Theorems B.5 and B.6 distinguish a fixed target from a fixed derivation. A direct sum of cyclic modules can witness every nonzero defect when the derivation may vary. No single derivation killing $x$ can do this in any direct sum of finitely generated modules.
+
+- [Four questions and Figure 1, p. 1](algebra-analysis-logic-v18.pdf#page=1)
+- [Results and prior work, pp. 5–6](algebra-analysis-logic-v18.pdf#page=5)
+- [Local and global algebraicity, pp. 12–14](algebra-analysis-logic-v18.pdf#page=12)
+- [Distributions and choice, pp. 15–21](algebra-analysis-logic-v18.pdf#page=15)
+- [Direct sums, torsion and cyclic targets, pp. 22–26](algebra-analysis-logic-v18.pdf#page=22)
+- [Localization and the continuum, pp. 27–28](algebra-analysis-logic-v18.pdf#page=27)
+- [Simultaneous prescriptions and definable functions, pp. 29–31](algebra-analysis-logic-v18.pdf#page=29)
+- [Finite systems and open questions, pp. 33–35](algebra-analysis-logic-v18.pdf#page=33)
+- [Fixed targets and fixed derivations, pp. 39–40](algebra-analysis-logic-v18.pdf#page=39)
+
 ## Version 17 · 2 January 2027
 
 **[Universality, defects, detectors and the role of choice (PDF)](algebra-analysis-logic-v17.pdf)**
