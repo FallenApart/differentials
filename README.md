@@ -2,6 +2,25 @@
 
 Sławomir Kapka
 
+## Version 15 · 2 January 2027
+
+**[Universality, defects, detectors and the role of choice (PDF)](algebra-analysis-logic-v15.pdf)**
+
+Which smooth functions $f$ satisfy $D(f)=f'D(x)$ for every real-linear derivation into every target module? Theorem 3.8 gives two equivalent answers in ZF. A single nonzero polynomial relation $P(x,f)=0$ holds on the whole line, or equivalently the Taylor series at every point is algebraic over $\mathbb R(t)$. If the identity fails, the points with transcendental Taylor series contain a nonempty perfect set.
+
+For polynomial-torsion targets, each derivation killing $x$ takes all its values in a fixed finite sum of point components (ZF + DC). In ZFC both $\sin x$ and $e^x$ test ordinariness for this class of targets. The two functions behave differently on Noetherian quotients of the localization, as Theorem 7.1 explains. Whether $e^x$ suffices for arbitrary targets remains open.
+
+Appendix B asks how large one target must be to witness every nonzero defect when the derivation may vary. In ZFC the least real dimension is the continuum, and the least number of module generators is the covering number of the meager ideal.
+
+- [Four research questions and Figure 1, p. 1](algebra-analysis-logic-v15.pdf#page=1)
+- [Local and global algebraicity, p. 11](algebra-analysis-logic-v15.pdf#page=11)
+- [Point-supported distributions in one and several variables, pp. 15–17](algebra-analysis-logic-v15.pdf#page=15)
+- [Finite support and simultaneous prescriptions, pp. 19–20](algebra-analysis-logic-v15.pdf#page=19)
+- [A cyclic detector in ZF, p. 23](algebra-analysis-logic-v15.pdf#page=23)
+- [Tests on Noetherian quotients, p. 26](algebra-analysis-logic-v15.pdf#page=26)
+- [Open questions, p. 30](algebra-analysis-logic-v15.pdf#page=30)
+- [Appendix B on witnessing every nonzero defect, pp. 34–36](algebra-analysis-logic-v15.pdf#page=34)
+
 ## Version 14 · 2 January 2027
 
 **[Universality, defects, detectors and the role of choice (PDF)](algebra-analysis-logic-v14.pdf)**
