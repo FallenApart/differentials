@@ -2,6 +2,25 @@
 
 Sławomir Kapka
 
+## Version 16 · 2 January 2027
+
+**[Universality, defects, detectors and the role of choice (PDF)](algebra-analysis-logic-v16.pdf)**
+
+Where can a smooth function $f$ fail the identity $D(f)=f'D(x)$? In ZF the support of the universal defect is exactly the closure of the points where the Taylor series of $f$ is transcendental over $\mathbb R(t)$. Theorem 3.8 identifies it with the set where no local polynomial relation holds.
+
+If every nonzero polynomial in $x$ acts invertibly on the target, we can also impose $D(e^x)=e^xD(x)$. Theorem 3.9 then gives the corresponding test over $\mathbb R(t,e^t)$. Example 3.4 explains why the restriction on the target matters.
+
+In ZFC Theorem 7.1 reduces simultaneous prescriptions on all nonzero Noetherian quotients of the localization to linear independence over residue fields. In particular, one can prescribe arbitrary values on any finite family of exponentials with rationally independent rates while keeping $D(x)=0$. Whether $e^x$ alone tests ordinariness for arbitrary targets remains open.
+
+- [Four research questions and Figure 1, p. 1](algebra-analysis-logic-v16.pdf#page=1)
+- [Support and the two Taylor criteria, pp. 10–12](algebra-analysis-logic-v16.pdf#page=10)
+- [Point-supported distributions in one and several variables, pp. 16–18](algebra-analysis-logic-v16.pdf#page=16)
+- [Polynomial torsion and attainable values, pp. 19–21](algebra-analysis-logic-v16.pdf#page=19)
+- [Size bounds and a cyclic detector for a closed nowhere dense set, pp. 22–23](algebra-analysis-logic-v16.pdf#page=22)
+- [Simultaneous prescriptions and tests on Noetherian quotients, pp. 26–27](algebra-analysis-logic-v16.pdf#page=26)
+- [Purity and open questions, pp. 29–30](algebra-analysis-logic-v16.pdf#page=29)
+- [Appendix B on witnessing every nonzero defect, pp. 34–35](algebra-analysis-logic-v16.pdf#page=34)
+
 ## Version 15 · 2 January 2027
 
 **[Universality, defects, detectors and the role of choice (PDF)](algebra-analysis-logic-v15.pdf)**
