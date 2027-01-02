@@ -2,6 +2,26 @@
 
 Sławomir Kapka
 
+## Version 17 · 2 January 2027
+
+**[Universality, defects, detectors and the role of choice (PDF)](algebra-analysis-logic-v17.pdf)**
+
+If two real-linear derivations on the smooth real line agree on $x$, when must they agree on every smooth function? Section 1.8 collects the answers obtained by fixing a function, fixing a target, or prescribing several values at once.
+
+Theorem 3.11 treats derivations into modules over the localization at nonzero polynomials in $x$. If we require agreement on both $x$ and $e^x$, agreement on $f$ for every such pair and target is equivalent to a global polynomial relation among $x,e^x,f$. The proof explains how to pass from Taylor relations to one polynomial on the whole line.
+
+In ZFC, Theorem 7.1 reduces simultaneous prescriptions on Noetherian quotients to linear independence over residue fields. Theorem B.5 gives the least number of generators of a single target that can witness every nonzero defect when the derivation may vary. It equals the least number of meager sets covering the line.
+
+- [Four questions and Figure 1, p. 1](algebra-analysis-logic-v17.pdf#page=1)
+- [Statements of the results, p. 5](algebra-analysis-logic-v17.pdf#page=5)
+- [Support and the two Taylor criteria, pp. 12–15](algebra-analysis-logic-v17.pdf#page=12)
+- [Point-supported distributions, pp. 16–22](algebra-analysis-logic-v17.pdf#page=16)
+- [Size, polynomial torsion and cyclic targets, pp. 23–27](algebra-analysis-logic-v17.pdf#page=23)
+- [The continuum threshold, pp. 28–29](algebra-analysis-logic-v17.pdf#page=28)
+- [Prescribing values on Noetherian quotients, pp. 30–32](algebra-analysis-logic-v17.pdf#page=30)
+- [Purity and open questions, pp. 34–36](algebra-analysis-logic-v17.pdf#page=34)
+- [One target for all nonzero defects, pp. 40–41](algebra-analysis-logic-v17.pdf#page=40)
+
 ## Version 16 · 2 January 2027
 
 **[Universality, defects, detectors and the role of choice (PDF)](algebra-analysis-logic-v16.pdf)**
